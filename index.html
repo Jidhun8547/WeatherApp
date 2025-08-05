@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <!-- header -->
+    <div class="header">
+        <h1>WEATHER APP</h1>
+        <div class="search-container">
+            <input type="text" id="input" placeholder="Enter city name" autocomplete="off">
+            <button id="search">Search</button>
+            <div id="suggestions" class="suggestions-dropdown"></div>
+        </div>
+    </div>
+
+    <!--body  -->
+    <main>
+        <!-- column 1 -->
+        <div class="weather">
+            <h2 id="city">Delhi, IN</h2>
+            <div class="temp-box">
+                <img src="./image/weather.png" alt="Weather Icon" id="img">
+                <p id="temperature">26 °C</p>
+            </div>
+            <span id="clouds">Broken Clouds</span>
+        </div>
+        
+        <!-- divider -->
+        <div class="divider1"></div>
+
+        <!-- column 2 -->
+        <div class="forecastH">
+            <p class="cast-header">Upcoming forecast</p>
+            <div class="templist">
+                <div class="next">
+                    <div>
+                        <p class="time">8:30 pm</p>
+                        <p>29 °C/26 °C</p>
+                    </div>
+                    <p class="desc">Light Rain</p>
+                </div>
+
+                <div class="next">
+                    <div>
+                        <p class="time">9:30 pm</p>
+                        <p>28 °C/25 °C</p>
+                    </div>
+                    <p class="desc">Light Rain</p>
+                </div>
+
+                <div class="next">
+                    <div>
+                        <p class="time">10:30 pm</p>
+                        <p>27 °C/24 °C</p>
+                    </div>
+                    <p class="desc">Cloudy</p>
+                </div>
+
+                <div class="next">
+                    <div>
+                        <p class="time">11:30 pm</p>
+                        <p>26 °C/23 °C</p>
+                    </div>
+                    <p class="desc">Clear Sky</p>
+                </div>
+
+                <div class="next">
+                    <div>
+                        <p class="time">12:30 am</p>
+                        <p>25 °C/22 °C</p>
+                    </div>
+                    <p class="desc">Clear Sky</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- forecast date -->
+    <div class="forecstD">
+        <div class="divider2"></div>
+        <p class="cast-header">Next 4 Days Forecast</p>
+        
+        <div class="weekF">
+            <div class="dayF">
+                <p class="date">Mon Aug 05 2025</p>
+                <p>31 °C/24 °C</p>
+                <p class="desc">Overcast Clouds</p>
+            </div>
+
+            <div class="dayF">
+                <p class="date">Tue Aug 06 2025</p>
+                <p>30 °C/23 °C</p>
+                <p class="desc">Light Rain</p>
+            </div>
+
+            <div class="dayF">
+                <p class="date">Wed Aug 07 2025</p>
+                <p>29 °C/22 °C</p>
+                <p class="desc">Sunny</p>
+            </div>
+
+            <div class="dayF">
+                <p class="date">Thu Aug 08 2025</p>
+                <p>32 °C/25 °C</p>
+                <p class="desc">Partly Cloudy</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Weather App by Jidhun K — All rights reserved.</p>
+        </div>
+    </div>
+
+    <script src="./weather.js"></script>
+</body>
+</html>
